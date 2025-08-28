@@ -1,0 +1,13 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Small circle -->
+  <circle cx="42" cy="8" r="1.5" fill="#D4AF37"/>
+  
+  <!-- First chevron (larger, darker brown) -->
+  <path d="M51 5 L65 19 L59 19 L51 11 L43 19 L37 19 Z" fill="#8B4513"/>
+  
+  <!-- Second chevron (smaller, lighter brown) -->
+  <path d="M51 12 L62 23 L57 23 L51 17 L45 23 L40 23 Z" fill="#CD853F"/>
+  
+  <!-- Company name -->
+  <text x="60" y="35" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2C3E50" text-anchor="middle">ZINDUKA</text>
+</svg>

@@ -1,0 +1,16 @@
+date,amount,description,category
+2024-01-15,4000,"Contract Payment",income
+2024-02-20,3500,"Contract Payment",income
+2024-03-10,4500,"Contract Payment",income
+2024-01-01,-2800,"Rent",housing
+2024-02-01,-2800,"Rent",housing
+2024-03-01,-2800,"Rent",housing
+2024-01-05,-1200,"Groceries & Dining",food
+2024-02-05,-1200,"Groceries & Dining",food
+2024-03-05,-1200,"Groceries & Dining",food
+2024-01-10,-600,"Car Payment",transportation
+2024-02-10,-600,"Car Payment",transportation
+2024-03-10,-600,"Car Payment",transportation
+2024-01-12,-800,"Credit Cards",debt
+2024-02-12,-800,"Credit Cards",debt
+2024-03-12,-800,"Credit Cards",debt

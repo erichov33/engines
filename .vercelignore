@@ -1,0 +1,55 @@
+# Dependencies
+node_modules
+*/node_modules
+
+# Development files
+.env.local
+.env.development
+*.log
+logs/
+
+# Test files
+*.test.js
+tests/
+__tests__/
+coverage/
+
+# Database files
+*.sqlite
+*.db
+database.sqlite
+
+# Temporary files
+temp_*
+*.tmp
+
+# Build artifacts
+frontend/build
+build/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backend uploads (will be handled by cloud storage in production)
+backend/uploads/
+uploads/
+
+# Scripts and documentation
+scripts/
+*.md
+DEPLOYMENT.md
+README.md
+
+# Development scripts
+deploy.sh
+start-production.sh
+debug-*.js
+test-*.js

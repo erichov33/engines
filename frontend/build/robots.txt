@@ -1,0 +1,15 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow: /staff/
+Disallow: /api/
+Disallow: *.json
+Disallow: *.xml
+
+# Allow public pages
+Allow: /
+Allow: /apply
+Allow: /status
+Allow: /products
+
+# Sitemap
+Sitemap: https://yourdomain.com/sitemap.xml
